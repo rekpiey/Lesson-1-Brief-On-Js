@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brief On Js</title>
+</head>
+<body>
+    <button onclick="myfunction()">Try Me</button>
+<p id="greet"></p>
+
+
+
+
+
+
+    <script>
+        var a = 10;
+        var b = True;
+        var c = "Man U vs Man city 2-0";
+        var d = null;
+        var e;
+function myfunction() {
+    var greet;
+    var time = new Date().getHours();
+    if (time < 10) {
+        greet = "Good morning";
+    } else if (time < 20) {
+        greet = "Good day";
+    } else {
+        greet = "Good evening";
+    }
+    document.getElementById("greet").innerHTML = greet;
+}
+
+var i = 0;
+var text = "";
+while (i < 5) {
+    text += "The number is " + i + "<br>";
+    i++;
+}
+document.getElementById("greet").innerHTML = text;
+    </script>
+</body>
+</html>
